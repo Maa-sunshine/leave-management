@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Leave</title>
+</head>
+<body>
+
+<h1>Edit Leave</h1>
+<form th:action="@{/update/{id}(id=${leave.id}})}"method="post">
+    Name:
+    <input type="text" name="name" th:value="${leave.neme}}">
+    <br><br>
+    Date:
+    <input type="date" name="date" th:value="${leave.date}}">
+    <br><br>
+   Reason:
+    <input type="text" name="reason" th:value="${leave.reason}}">
+    <br><br>
+
+    <button type="submit">Update</button>
+
+</form>
+
+<br>
+<a href="/list">Back to List</a>
+
+</body>
+</html>
